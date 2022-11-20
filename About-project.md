@@ -1,0 +1,1 @@
+This project is created to save the customer data and his comments. The customer should give his name, Email, photo, and description. The data provided by the customer is entered by the employee where the employee has their login id and password. It will be updated in the database and can be deleted, viewed, and edited by the employee.
